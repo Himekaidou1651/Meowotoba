@@ -1,0 +1,11 @@
+.gradle/
+**/build/
+.kotlin/
+kotlin-js-store/
+local.properties
+.idea/
+*.iml
+node_modules/
+
+# 仅用于本地 UI 设计验证，不随主工程发布。
+/UIDESIGNTEST/

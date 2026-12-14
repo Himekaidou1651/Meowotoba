@@ -1,0 +1,13 @@
+site:
+  title: "Meowkotoba"
+
+server:
+  files:
+    dev:
+      contentRoot: "build/processedResources/js/main/public"
+      script: "build/kotlin-webpack/js/developmentExecutable/webApp.js"
+      api: "build/libs/webApp.jar"
+    prod:
+      script: "build/kotlin-webpack/js/productionExecutable/webApp.js"
+      siteRoot: ".kobweb/site"
+  port: 8081

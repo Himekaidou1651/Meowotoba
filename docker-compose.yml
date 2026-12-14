@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: meowkotoba-postgres
+    environment:
+      POSTGRES_DB: meowkotoba
+      POSTGRES_USER: meowkotoba
+      POSTGRES_PASSWORD: meowkotoba
+    ports:
+      - "5432:5432"
+    volumes:
+      - meowkotoba-postgres-data:/var/lib/postgresql/data
+
+volumes:
+  meowkotoba-postgres-data:
