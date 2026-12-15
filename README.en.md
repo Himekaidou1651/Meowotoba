@@ -22,6 +22,7 @@
   <img alt="Web" src="https://img.shields.io/badge/Web-Kobweb-4285F4">
   <img alt="Server" src="https://img.shields.io/badge/Server-Ktor-087CFA">
   <img alt="Database" src="https://img.shields.io/badge/Database-PostgreSQL-4169E1?logo=postgresql&logoColor=white">
+  <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/License-Apache%202.0-blue.svg"></a>
 </p>
 
 </div>
@@ -225,4 +226,6 @@ When adding modules or cross-layer calls, update this README's module boundaries
 
 ## License
 
-The repository does not yet include an open-source license. Choose and add an appropriate license before distributing the project or accepting contributions.
+This project is licensed under the [Apache License 2.0](LICENSE).
+
+You may use, reproduce, modify, and distribute the project in accordance with the license terms. When distributing modified files, retain the copyright, license, and attribution notices required by the license.

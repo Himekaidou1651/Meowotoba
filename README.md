@@ -21,6 +21,7 @@
   <img alt="Web" src="https://img.shields.io/badge/Web-Kobweb-4285F4">
   <img alt="Server" src="https://img.shields.io/badge/Server-Ktor-087CFA">
   <img alt="Database" src="https://img.shields.io/badge/Database-PostgreSQL-4169E1?logo=postgresql&logoColor=white">
+  <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/License-Apache%202.0-blue.svg"></a>
 </p>
 
 </div>
@@ -224,4 +225,6 @@ Compose 文件中的默认数据库凭据仅供本地开发。当前服务端尚
 
 ## 许可
 
-仓库尚未添加开源许可证。若计划公开分发或接受贡献，请先确定并添加适用的 License 文件。
+本项目采用 [Apache License 2.0](LICENSE) 开源协议。
+
+你可以在遵守协议条款的前提下使用、复制、修改和分发本项目。分发修改后的文件时，请保留协议要求的版权、许可和归属声明。
