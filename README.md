@@ -161,24 +161,20 @@ Windows PowerShell：
 
 ### 启动 Web 与服务端
 
+请确保 JAVA_HOME 指向 JDK 21 的安装目录，并在项目根目录打开两个 PowerShell 终端。
+
 先在一个 PowerShell 终端启动网页端：
 
 ~~~powershell
-$env:JAVA_HOME = 'C:\Program Files\Eclipse Adoptium\jdk-21.0.13.10002-hotspot'
-$env:Path = "$env:JAVA_HOME\bin;$env:Path"
-Set-Location E:\Meowotoba
 .\gradlew.bat :webApp:kobwebStop
 .\gradlew.bat :webApp:kobwebStart
 ~~~
 
 网页地址：http://localhost:8081
 
-再打开另一个 PowerShell 终端启动后端：
+再在另一个终端启动后端：
 
 ~~~powershell
-$env:JAVA_HOME = 'C:\Program Files\Eclipse Adoptium\jdk-21.0.13.10002-hotspot'
-$env:Path = "$env:JAVA_HOME\bin;$env:Path"
-Set-Location E:\Meowotoba
 .\gradlew.bat :server:run
 ~~~
 

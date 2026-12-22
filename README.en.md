@@ -162,24 +162,20 @@ After installing and configuring the Android SDK, opt into the Android module:
 
 ### Run the Web App and Backend
 
+Make sure JAVA_HOME points to your JDK 21 installation and open two PowerShell terminals in the project root.
+
 Start the web app in one PowerShell terminal:
 
 ~~~powershell
-$env:JAVA_HOME = 'C:\Program Files\Eclipse Adoptium\jdk-21.0.13.10002-hotspot'
-$env:Path = "$env:JAVA_HOME\bin;$env:Path"
-Set-Location E:\Meowotoba
 .\gradlew.bat :webApp:kobwebStop
 .\gradlew.bat :webApp:kobwebStart
 ~~~
 
 Open the web app at http://localhost:8081.
 
-Then open another PowerShell terminal and start the backend:
+Then start the backend in the other terminal:
 
 ~~~powershell
-$env:JAVA_HOME = 'C:\Program Files\Eclipse Adoptium\jdk-21.0.13.10002-hotspot'
-$env:Path = "$env:JAVA_HOME\bin;$env:Path"
-Set-Location E:\Meowotoba
 .\gradlew.bat :server:run
 ~~~
 
